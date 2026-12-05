@@ -51,12 +51,32 @@ Ingénieur logiciel basé en **Tunisie**, avec un background en **fintech**. Je 
 ## 🚀 Projets à la une
 
 <div align="center">
-
-<a href="https://github.com/ihebhafsia/HiStudy"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=ihebhafsia&repo=HiStudy&theme=tokyonight&hide_border=true&border_radius=12" alt="HiStudy" /></a>
-<a href="https://github.com/ihebhafsia/reglitrack"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=ihebhafsia&repo=reglitrack&theme=tokyonight&hide_border=true&border_radius=12" alt="reglitrack" /></a>
-<a href="https://github.com/ihebhafsia/wondersprout"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=ihebhafsia&repo=wondersprout&theme=tokyonight&hide_border=true&border_radius=12" alt="wondersprout" /></a>
-<a href="https://github.com/ihebhafsia/neuralops-ai"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=ihebhafsia&repo=neuralops-ai&theme=tokyonight&hide_border=true&border_radius=12" alt="neuralops-ai" /></a>
-
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ihebhafsia/HiStudy">📚 HiStudy</a></h3>
+      Plateforme e-learning : gestion de cours en ligne, inscription des étudiants et suivi de progression.<br/><br/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ihebhafsia/reglitrack">🛡️ reglitrack</a></h3>
+      Application web de suivi des équipements et des inspections réglementaires.<br/><br/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ihebhafsia/wondersprout">🌱 wondersprout</a></h3>
+      Plateforme éducative interactive en français pour les enfants de 3 à 10 ans.<br/><br/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ihebhafsia/neuralops-ai">🧠 neuralops-ai</a></h3>
+      Projet orienté IA et opérations, développé en TypeScript.<br/><br/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+    </td>
+  </tr>
+</table>
 </div>
 
 ---
@@ -65,10 +85,9 @@ Ingénieur logiciel basé en **Tunisie**, avec un background en **fintech**. Je 
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ihebhafsia&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ihebhafsia&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&langs_count=6" alt="Top languages" />
-
 <img src="https://streak-stats.demolab.com?user=ihebhafsia&theme=tokyonight&hide_border=true&border_radius=12" alt="Streak" />
+
+<br/><br/>
 
 <!-- Snake animé : généré par .github/workflows/snake.yml -->
 <picture>
