@@ -11,8 +11,9 @@
 <br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-iheb--hafsia-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://iheb-hafsia-portfolio.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/REMPLACE-PAR-TON-LIEN)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:REMPLACE@email.com)
+[![GitHub](https://img.shields.io/badge/GitHub-@ihebhafsia-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ihebhafsia)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iheb-hafsia-123b59242)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hafsia.iheb@gmail.com)
 ![Profile views](https://komarev.com/ghpvc/?username=ihebhafsia&style=for-the-badge&color=1d4ed8&label=VIEWS)
 
 </div>
