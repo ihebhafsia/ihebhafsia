@@ -1,19 +1,22 @@
-<!-- Header animé (vague) -->
+<!-- Header (self-hosted SVG) -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=220&section=header&text=Iheb%20Hafsia&fontSize=62&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Software%20Engineer%20%C2%B7%20Full-Stack%20%26%20AI%2FML&descSize=20&descAlignY=60" alt="Iheb Hafsia - Software Engineer" />
+<img width="100%" src="./assets/header.svg" alt="Iheb Hafsia - Software Engineer" />
 
 <!-- Texte qui s'écrit tout seul -->
-<a href="https://iheb-hafsia-portfolio.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+scalable+full-stack+products;React+%C2%B7+Node.js+%C2%B7+TypeScript+%C2%B7+FastAPI;Turning+data+into+AI-powered+features;Fintech+background%2C+product+mindset" alt="Typing animation" />
-</a>
-
-<br/>
+<p align="center">
+  <a href="https://iheb-hafsia-portfolio.vercel.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+scalable+full-stack+products;React+%C2%B7+Node.js+%C2%B7+TypeScript+%C2%B7+FastAPI;Turning+data+into+AI-powered+features;Fintech+background%2C+product+mindset" alt="Typing animation" />
+  </a>
+</p>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-iheb--hafsia-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://iheb-hafsia-portfolio.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-@ihebhafsia-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ihebhafsia)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iheb-hafsia-123b59242)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hafsia.iheb@gmail.com)
+
+<br/>
+
 ![Profile views](https://komarev.com/ghpvc/?username=ihebhafsia&style=for-the-badge&color=1d4ed8&label=VIEWS)
 
 </div>
@@ -103,6 +106,6 @@ Ingénieur logiciel basé en **Tunisie**, avec un background en **fintech**. Je 
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=100&section=footer" alt="footer" />
+<img width="100%" src="./assets/footer.svg" alt="footer" />
 
 </div>

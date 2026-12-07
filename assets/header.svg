@@ -1,0 +1,27 @@
+<svg width="854" height="220" viewBox="0 0 854 220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1d4ed8" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <style>
+      .title {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 54px;
+        font-weight: 700;
+        fill: #ffffff;
+      }
+      .subtitle {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 20px;
+        font-weight: 500;
+        fill: #e2e8f0;
+      }
+    </style>
+  </defs>
+  <path fill="url(#headerGrad)" fill-opacity="0.35" d="M 0 0 L 854 0 L 854 165 Q 640 215 427 175 T 0 185 Z" />
+  <path fill="url(#headerGrad)" d="M 0 0 L 854 0 L 854 150 Q 640 200 427 160 T 0 170 Z" />
+  <text x="427" y="90" text-anchor="middle" class="title">Iheb Hafsia</text>
+  <text x="427" y="128" text-anchor="middle" class="subtitle">Software Engineer · Full-Stack &amp; AI/ML</text>
+</svg>
